@@ -184,21 +184,48 @@
 .project-details {
   display: flex;
   flex-direction: column;
-  gap: 1.4rem;
+  gap: 1.6rem;
   margin: 0;
   font-size: var(--fs-base);
 }
 
+/* Etiquetas en tipo oración (más legibles que en MAYÚSCULAS) */
 .project-details__label {
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 .project-details__value {
+  margin: 0.2rem 0 0;
+  line-height: 1.65;
+  color: var(--color-text-body);
+}
+
+/* ---------- Cifra clave del proyecto ---------- */
+.project-impact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 1rem;
   margin: 0;
+  padding: 1.2rem 1.4rem;
+  border-left: 0.4rem solid var(--color-accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--color-accent-soft);
+}
+
+.project-impact__value {
+  font-family: var(--font-heading);
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-accent);
+}
+
+.project-impact__label {
+  font-size: var(--fs-base-sm);
+  color: var(--color-text-body);
 }
 
 /* ---------- Imagen ampliable ---------- */

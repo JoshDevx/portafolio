@@ -50,6 +50,8 @@ create table if not exists public.projects (
   process           text not null default '',
   result_label      text not null default 'Hallazgos',
   result            text not null default '',
+  impact_value      text not null default '',
+  impact_label      text not null default '',
   tools             text not null default '',
   image_url         text not null default '',
   image_alt         text not null default '',

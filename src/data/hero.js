@@ -7,7 +7,7 @@ export const HERO = {
     'Power Automate, trabajo con SQL Server y DAX, y publico reportes para supervisores y jefaturas.',
   actions: [
     { label: 'Ver proyectos', href: '#proyectos', variant: 'primary' },
-    { label: 'Descargar CV', href: '#contacto', variant: 'secondary' },
+    { label: 'Contactar', href: '#contacto', variant: 'secondary' },
   ],
 };
 
@@ -25,5 +25,5 @@ export const STATS = [
   { value: '4+ años', label: 'trabajando con datos en agroindustria' },
   { value: '10+', label: 'tableros de Power BI para tres macrofundos' },
   { value: '5', label: 'formularios conectados a Power BI con Power Automate' },
-  { value: 'Mismo día', label: 'en lugar del día siguiente para ver los indicadores' },
+  { value: 'Mismo día', label: 'indicadores disponibles el día de la labor (antes, al día siguiente)' },
 ];

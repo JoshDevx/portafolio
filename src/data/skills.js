@@ -30,4 +30,4 @@ export const SKILLS = [
 ];
 
 export const SKILLS_LEARNING =
-  'Reforzando ahora: Python (pandas), Git y GitHub. También tengo base en Java y .NET.';
+  'Actualmente reforzando: Python (pandas), Git y GitHub. También cuento con base en Java y .NET.';

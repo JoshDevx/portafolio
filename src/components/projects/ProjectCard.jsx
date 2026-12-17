@@ -1,5 +1,6 @@
 import ProjectDetails from './ProjectDetails.jsx';
 import ZoomableImage from './ZoomableImage.jsx';
+import ProjectImpact from './ProjectImpact.jsx';
 
 /**
  * Tarjeta de proyecto. Con `project.wide` ocupa todo el ancho de la grilla
@@ -25,6 +26,7 @@ export default function ProjectCard({ project, onZoom }) {
         <h3 id={titleId} className="project__title">
           {project.title}
         </h3>
+        <ProjectImpact value={project.impact_value} label={project.impact_label} />
         <ProjectDetails project={project} />
 
         {project.extra_image_url && (

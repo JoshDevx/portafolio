@@ -22,7 +22,7 @@ export const EXPERIENCE = [
     achievements: [
       'Desarrollé dos tableros de Power BI sobre crecimiento, mortalidad y causas de pérdida de plantines.',
       'Centralicé los registros de Insectos Útiles y Plantinera, y automaticé en Excel los reportes del Laboratorio de Calidad de Aguas.',
-      'Reconocido como «Mejor Trabajador del Área» en el primer trimestre de 2024 y de 2025.',
     ],
+    award: 'Reconocido como «Mejor Trabajador del Área» en el primer trimestre de 2024 y de 2025.',
   },
 ];

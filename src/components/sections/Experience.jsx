@@ -17,6 +17,13 @@ export default function Experience() {
               <p className="job__period">{job.period}</p>
             </div>
 
+            {job.award && (
+              <p className="job__award">
+                <span className="job__award-label">Reconocimiento</span>
+                {job.award}
+              </p>
+            )}
+
             <ul className="job__achievements">
               {job.achievements.map((text) => (
                 <li key={text}>{text}</li>

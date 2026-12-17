@@ -26,6 +26,11 @@
 
   --color-focus: #f59e0b;         /* contorno de foco accesible */
 
+  /* Acento para cifras clave y reconocimientos (contraste AA sobre blanco) */
+  --color-accent: #b45309;
+  --color-accent-soft: #fef3c7;
+  --color-accent-border: #fcd34d;
+
   /* Estados (panel y formularios) */
   --color-danger: #b91c1c;
   --color-danger-dark: #991b1b;

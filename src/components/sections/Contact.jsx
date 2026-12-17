@@ -11,7 +11,7 @@ export default function Contact() {
           <h2 id="contacto-titulo" className="contact__title">
             {CONTACT.title}
           </h2>
-          <p className="contact__text">{CONTACT.text}</p>
+          <p className="contact__text">{CONTACT.cvUrl ? CONTACT.text : CONTACT.textWithoutCv}</p>
         </div>
 
         <ul className="contact__links">
@@ -27,11 +27,13 @@ export default function Contact() {
               </a>
             </li>
           ))}
-          <li>
-            <a href={CONTACT.cvUrl} className="contact__link" download>
-              Descargar CV (PDF)
-            </a>
-          </li>
+          {CONTACT.cvUrl && (
+            <li>
+              <a href={CONTACT.cvUrl} className="contact__link" download>
+                Descargar CV (PDF)
+              </a>
+            </li>
+          )}
         </ul>
       </div>
     </Section>

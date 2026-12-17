@@ -1,5 +1,6 @@
 import ProjectDetails from './ProjectDetails.jsx';
 import ZoomableImage from './ZoomableImage.jsx';
+import ProjectImpact from './ProjectImpact.jsx';
 
 /** Proyecto principal: ficha + captura lado a lado y diagrama del flujo de datos. */
 export default function FeaturedProject({ project, onZoom }) {
@@ -14,6 +15,7 @@ export default function FeaturedProject({ project, onZoom }) {
           <h3 id={`${project.slug}-titulo`} className="project__title project__title--lg">
             {project.title}
           </h3>
+          <ProjectImpact value={project.impact_value} label={project.impact_label} />
           <ProjectDetails project={project} />
         </div>
 

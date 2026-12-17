@@ -5,7 +5,7 @@ export const ABOUT = {
   paragraphs: [
     'Tengo más de cuatro años de experiencia en agroindustria, donde pasé de registrar datos en Excel a automatizar su captura y publicarlos en Power BI.',
     'Soy egresado de Computación e Informática (Cibertec) y estudio Ingeniería de Sistemas en la UPC.',
-    'Me gusta que mis tableros los usen supervisores y jefaturas en su trabajo diario, no que queden en un archivo.',
+    'Diseño tableros pensados para el uso diario de supervisores y jefaturas, no para quedar archivados.',
   ],
   highlights: [
     {

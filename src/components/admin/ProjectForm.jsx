@@ -15,6 +15,8 @@ export const EMPTY_PROJECT = {
   process: '',
   result_label: 'Hallazgos',
   result: '',
+  impact_value: '',
+  impact_label: '',
   tools: '',
   image_url: '',
   image_alt: '',
@@ -29,6 +31,8 @@ export const EMPTY_PROJECT = {
 const TEXT_FIELDS = [
   { name: 'title', label: 'Título', required: true },
   { name: 'category', label: 'Categoría', hint: 'Ej.: Power BI · DAX · Riego' },
+  { name: 'impact_value', label: 'Cifra clave', hint: 'Se muestra grande en ámbar. Ej.: 103%' },
+  { name: 'impact_label', label: 'Descripción de la cifra clave', hint: 'Ej.: de cumplimiento de riego en septiembre de 2026' },
   { name: 'problem', label: 'Problema de negocio', rows: 3 },
   { name: 'data_used', label: 'Datos usados', rows: 3 },
   { name: 'process', label: 'Proceso', rows: 3 },
