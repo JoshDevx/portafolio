@@ -6,20 +6,19 @@ import ZoomableImage from './ZoomableImage.jsx';
  * y coloca la captura junto al texto (como el último proyecto del diseño).
  */
 export default function ProjectCard({ project, onZoom }) {
-  const titleId = `${project.id}-titulo`;
+  const titleId = `${project.slug}-titulo`;
 
   return (
-    <article
-      className={`project${project.wide ? ' project--wide' : ''}`}
-      aria-labelledby={titleId}
-    >
-      <ZoomableImage
-        src={project.image_url}
-        alt={project.image_alt}
-        onZoom={onZoom}
-        cover
-        className="project__cover"
-      />
+    <article className={`project${project.wide ? ' project--wide' : ''}`} aria-labelledby={titleId}>
+      {project.image_url && (
+        <ZoomableImage
+          src={project.image_url}
+          alt={project.image_alt}
+          onZoom={onZoom}
+          cover
+          className="project__cover"
+        />
+      )}
 
       <div className="project__body">
         <p className="project__category">{project.category}</p>

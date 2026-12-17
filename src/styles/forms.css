@@ -1,0 +1,116 @@
+/* Estilos de formulario compartidos por login, registro y panel */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.field__label {
+  font-size: var(--fs-base-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.field__hint {
+  font-size: var(--fs-sm);
+  color: var(--color-text-subtle);
+}
+
+.field__input {
+  width: 100%;
+  min-height: 4.4rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--fs-base);
+}
+
+textarea.field__input {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.field__input:focus-visible {
+  outline: 0.3rem solid var(--color-focus);
+  outline-offset: 0;
+  border-color: var(--color-primary);
+}
+
+.field--check {
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+.field--check input {
+  width: 2rem;
+  height: 2rem;
+  accent-color: var(--color-primary);
+}
+
+/* Botones reales (<button>) con el mismo aspecto que .btn */
+button.btn {
+  border: 0;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+button.btn--secondary {
+  border: 1px solid var(--color-border-strong);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.btn--danger {
+  background: var(--color-danger);
+  color: var(--color-surface);
+}
+
+.btn--danger:hover {
+  background: var(--color-danger-dark);
+  color: var(--color-surface);
+}
+
+.btn--small {
+  min-height: 4rem;
+  padding-inline: 1.6rem;
+  font-size: var(--fs-base-sm);
+}
+
+/* Mensajes de feedback (éxito / error / info) */
+.notice {
+  margin: 0;
+  padding: 1.2rem 1.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid;
+  font-size: var(--fs-base);
+}
+
+.notice--error {
+  background: var(--color-danger-soft);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger-dark);
+}
+
+.notice--success {
+  background: var(--color-success-soft);
+  border-color: var(--color-success-border);
+  color: var(--color-success);
+}
+
+.notice--info {
+  background: var(--color-primary-soft);
+  border-color: var(--color-contact-border);
+  color: var(--color-primary-ink);
+}

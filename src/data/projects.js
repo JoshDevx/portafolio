@@ -10,7 +10,7 @@ export const PROJECTS_INTRO =
 
 export const PROJECTS = [
   {
-    id: 'registro-labores',
+    slug: 'registro-labores',
     featured: true,
     category: 'Proyecto principal · Automatización + Power BI',
     title: 'Registro de labores en tiempo real: de Microsoft Forms a Power BI',
@@ -35,7 +35,7 @@ export const PROJECTS = [
     ],
   },
   {
-    id: 'riego',
+    slug: 'riego',
     category: 'Power BI · DAX · Riego',
     title: 'Cumplimiento de riego: programado vs aplicado',
     problem:
@@ -54,7 +54,7 @@ export const PROJECTS = [
     extra_image_alt: 'Pantalla de inicio del tablero de riego con el menú de navegación entre vistas',
   },
   {
-    id: 'jornales',
+    slug: 'jornales',
     category: 'Power BI · DAX · Presupuesto de jornales',
     title: 'Jornales presupuestados vs utilizados',
     problem:
@@ -73,7 +73,7 @@ export const PROJECTS = [
     extra_image_alt: 'Velocímetro de jornales utilizados por día frente a los presupuestados',
   },
   {
-    id: 'clima',
+    slug: 'clima',
     category: 'SQL Server · Power Query · DAX · Clima',
     title: 'Clima y evapotranspiración con alertas visuales',
     problem:
@@ -90,7 +90,7 @@ export const PROJECTS = [
     image_alt: 'Tablero de clima: temperatura, evapotranspiración y su variabilidad por semana',
   },
   {
-    id: 'yemas',
+    slug: 'yemas',
     category: 'Power BI · Calidad de siembra',
     title: 'Calidad de yemas y brotamiento por equipo y turno',
     problem:
@@ -107,7 +107,7 @@ export const PROJECTS = [
     image_alt: 'Tablero de calidad de yemas y brotamiento por equipo y turno',
   },
   {
-    id: 'cosecha',
+    slug: 'cosecha',
     wide: true, // ocupa todo el ancho de la grilla, con imagen y texto lado a lado
     category: 'Power BI · Cosecha',
     title: 'Monitoreo de cosecha y descepamiento',

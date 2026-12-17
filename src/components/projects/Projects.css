@@ -233,3 +233,8 @@
 .project--wide .project__cover {
   border-bottom: 0;
 }
+
+.projects__status {
+  margin: 0;
+  color: var(--color-text-muted);
+}

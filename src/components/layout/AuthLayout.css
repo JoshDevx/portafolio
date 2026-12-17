@@ -1,0 +1,43 @@
+.auth {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2.4rem var(--gutter) 6.4rem;
+}
+
+.auth__header {
+  margin-bottom: 3.2rem;
+}
+
+.auth__brand {
+  display: inline-block;
+}
+
+.auth__card {
+  width: 100%;
+  max-width: 44rem;
+  padding: clamp(2.4rem, 5vw, 4rem);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.auth__title {
+  margin: 0 0 2.4rem;
+  font-family: var(--font-heading);
+  font-size: var(--fs-3xl);
+  line-height: 1.2;
+}
+
+.auth__text {
+  margin: 0 0 2.4rem;
+  color: var(--color-text-muted);
+}
+
+.auth__switch {
+  margin: 2.4rem 0 0;
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+}

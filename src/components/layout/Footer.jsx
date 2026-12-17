@@ -1,4 +1,5 @@
 import { SITE } from '../../data/site.js';
+import { Link } from '../../lib/router.jsx';
 import './Footer.css';
 
 /** Pie de página. El año se calcula para no tener que actualizarlo a mano. */
@@ -11,6 +12,9 @@ export default function Footer() {
         <p className="site-footer__text">
           © {year} {SITE.name} · {SITE.location}
         </p>
+        <Link to="/login" className="site-footer__link">
+          Acceso administrador
+        </Link>
       </div>
     </footer>
   );

@@ -26,6 +26,15 @@
 
   --color-focus: #f59e0b;         /* contorno de foco accesible */
 
+  /* Estados (panel y formularios) */
+  --color-danger: #b91c1c;
+  --color-danger-dark: #991b1b;
+  --color-danger-soft: #fef2f2;
+  --color-danger-border: #fecaca;
+  --color-success: #166534;
+  --color-success-soft: #f0fdf4;
+  --color-success-border: #bbf7d0;
+
   /* Tipografía */
   --font-body: 'Inter', system-ui, sans-serif;
   --font-heading: 'Space Grotesk', 'Inter', sans-serif;

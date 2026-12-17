@@ -4,7 +4,16 @@
 }
 
 .site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem 2.4rem;
   padding-block: 2.4rem;
+}
+
+.site-footer__link {
+  font-size: var(--fs-base-sm);
+  color: var(--color-text-muted);
 }
 
 .site-footer__text {
