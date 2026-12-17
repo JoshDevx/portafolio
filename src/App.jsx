@@ -4,6 +4,7 @@ import Section from './components/ui/Section.jsx';
 import Hero from './components/sections/Hero.jsx';
 import About from './components/sections/About.jsx';
 import Projects from './components/sections/Projects.jsx';
+import Skills from './components/sections/Skills.jsx';
 
 /**
  * Página pública. Las secciones se rellenan una a una en las próximas etapas;
@@ -21,7 +22,7 @@ export default function App() {
       <main id="contenido" tabIndex={-1}>
         <Hero />
         <About />
-        <Section id="habilidades" eyebrow="Habilidades" title="[CONTENIDO PRÓXIMA ETAPA]" />
+        <Skills />
         <Section id="experiencia" alt eyebrow="Experiencia" title="[CONTENIDO PRÓXIMA ETAPA]" />
         <Projects />
         <Section id="formacion" alt eyebrow="Formación" title="[CONTENIDO PRÓXIMA ETAPA]" />

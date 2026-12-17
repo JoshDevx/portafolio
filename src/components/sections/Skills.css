@@ -1,0 +1,32 @@
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  padding: 2.4rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.skill__name {
+  margin: 0 0 0.4rem;
+  font-size: var(--fs-lg);
+}
+
+.skill__level {
+  margin: 0 0 1.4rem;
+  font-size: var(--fs-base-sm);
+  color: var(--color-text-muted);
+}
+
+.skills__learning {
+  margin: 2.4rem 0 0;
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+}
