@@ -1,0 +1,42 @@
+/* Dos columnas en escritorio; una sola cuando no caben 42rem por columna */
+.about {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 42rem), 1fr));
+  gap: 4.8rem;
+}
+
+.about__paragraph {
+  margin: 0 0 1.4rem;
+  color: var(--color-text-body);
+}
+
+.about__paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.about__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.highlight {
+  padding: 2rem 2.2rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.highlight__title {
+  margin: 0 0 0.4rem;
+  font-size: var(--fs-md);
+}
+
+.highlight__text {
+  margin: 0;
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+}
