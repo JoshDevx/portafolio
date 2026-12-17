@@ -1,6 +1,7 @@
 import Header from './components/layout/Header.jsx';
 import Footer from './components/layout/Footer.jsx';
 import Section from './components/ui/Section.jsx';
+import Hero from './components/sections/Hero.jsx';
 
 /**
  * Página pública. Las secciones se rellenan una a una en las próximas etapas;
@@ -16,7 +17,7 @@ export default function App() {
       <Header />
 
       <main id="contenido" tabIndex={-1}>
-        <Section id="inicio" eyebrow="Inicio" title="[CONTENIDO PRÓXIMA ETAPA]" />
+        <Hero />
         <Section id="sobre-mi" alt eyebrow="Sobre mí" title="[CONTENIDO PRÓXIMA ETAPA]" />
         <Section id="habilidades" eyebrow="Habilidades" title="[CONTENIDO PRÓXIMA ETAPA]" />
         <Section id="experiencia" alt eyebrow="Experiencia" title="[CONTENIDO PRÓXIMA ETAPA]" />

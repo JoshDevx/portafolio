@@ -1,0 +1,110 @@
+.hero {
+  padding-block: clamp(4.8rem, 8vw, 8.8rem) clamp(3.2rem, 5vw, 5.6rem);
+}
+
+/* Dos columnas en escritorio; una sola cuando no caben 42rem por columna */
+.hero__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 42rem), 1fr));
+  gap: 4.8rem;
+  align-items: center;
+}
+
+.hero__badge {
+  display: inline-block;
+  margin: 0 0 2rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-ink);
+  font-size: var(--fs-base-sm);
+  font-weight: 600;
+}
+
+.hero__title {
+  margin: 0 0 2rem;
+  font-family: var(--font-heading);
+  font-size: var(--fs-h1);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.hero__text {
+  margin: 0 0 3.2rem;
+  max-width: 56rem;
+  font-size: var(--fs-lg);
+  color: var(--color-text-muted);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+/* Tarjeta "Resumen en 30 segundos" */
+.summary {
+  padding: 2.8rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.summary__title {
+  margin: 0 0 1.6rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.summary__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin: 0;
+}
+
+.summary__label {
+  font-size: var(--fs-sm);
+  color: var(--color-text-subtle);
+}
+
+.summary__value {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Fila de métricas */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+  gap: 1.6rem;
+  margin-top: 4rem;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+.stats__item {
+  padding: 1.8rem 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.stats__value {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--fs-stat);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-primary);
+}
+
+.stats__label {
+  margin: 0.6rem 0 0;
+  font-size: var(--fs-base-sm);
+  color: var(--color-text-muted);
+}
