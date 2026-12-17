@@ -1,0 +1,50 @@
+.image-dialog {
+  width: min(140rem, 100% - 3.2rem);
+  max-height: calc(100dvh - 3.2rem);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.image-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.image-dialog__figure {
+  margin: 0;
+}
+
+.image-dialog__img {
+  width: 100%;
+  height: auto;
+  max-height: calc(100dvh - 12rem);
+  object-fit: contain;
+  background: var(--color-surface-muted);
+}
+
+.image-dialog__caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  padding: 1.2rem 1.6rem;
+  font-size: var(--fs-base-sm);
+  color: var(--color-text-muted);
+}
+
+.image-dialog__close {
+  min-height: 4.4rem;
+  padding-inline: 2rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-surface);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.image-dialog__close:hover {
+  background: var(--color-primary-dark);
+}

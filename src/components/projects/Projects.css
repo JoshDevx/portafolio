@@ -1,0 +1,235 @@
+/* ---------- Contenedores ---------- */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 48rem), 1fr));
+  gap: 2.4rem;
+}
+
+/* ---------- Tarjeta base ---------- */
+.project {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+/* Proyecto ancho: imagen y texto lado a lado, ocupando toda la fila */
+.project--wide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 44rem), 1fr));
+  grid-column: 1 / -1;
+}
+
+.project__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 1.4rem;
+  padding: 2.4rem;
+}
+
+.project__category {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.project__category--accent {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.project__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-2xl);
+  line-height: 1.25;
+}
+
+.project__title--lg {
+  font-size: var(--fs-3xl);
+  line-height: 1.2;
+}
+
+.project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 2rem;
+  margin-top: auto;
+  padding-top: 0.4rem;
+}
+
+.project__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 4.4rem;
+  font-weight: 600;
+}
+
+/* ---------- Proyecto principal ---------- */
+.project__split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 44rem), 1fr));
+}
+
+.project__body--featured {
+  padding: 2.8rem;
+}
+
+.project__media {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2.4rem;
+  background: var(--color-primary-soft);
+}
+
+.project__caption {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.project__flow {
+  padding: 2rem 2.8rem 2.8rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.project__flow .project-details__label {
+  margin: 0 0 1.2rem;
+}
+
+/* Diagrama de flujo: cajas unidas por flechas dibujadas con CSS */
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flow__step {
+  position: relative;
+  flex: 1 1 13rem;
+  padding: 1rem 1.2rem;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+/* Flecha entre pasos (decorativa: el orden ya lo da la <ol>) */
+.flow__step:not(:last-child) {
+  margin-right: 2rem;
+}
+
+.flow__step:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  top: 50%;
+  right: -2.2rem;
+  transform: translateY(-50%);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* En pantallas estrechas los pasos se apilan y la flecha apunta hacia abajo */
+@media (max-width: 40em) {
+  .flow {
+    flex-direction: column;
+  }
+
+  .flow__step {
+    flex: none; /* en columna, la base de 13rem sería altura */
+  }
+
+  .flow__step:not(:last-child) {
+    margin-right: 0;
+    margin-bottom: 2rem;
+  }
+
+  .flow__step:not(:last-child)::after {
+    content: '↓';
+    top: auto;
+    right: auto;
+    bottom: -2.4rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.flow__name {
+  display: block;
+  font-size: var(--fs-base-sm);
+  font-weight: 600;
+}
+
+.flow__detail {
+  display: block;
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+/* ---------- Ficha (problema, datos, proceso...) ---------- */
+.project-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  margin: 0;
+  font-size: var(--fs-base);
+}
+
+.project-details__label {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.project-details__value {
+  margin: 0;
+}
+
+/* ---------- Imagen ampliable ---------- */
+.zoomable {
+  display: block;
+  line-height: 0;
+  cursor: zoom-in;
+}
+
+.zoomable__img {
+  width: 100%;
+  height: auto;
+}
+
+/* Recorte 16:9 anclado arriba a la izquierda, como en el diseño */
+.zoomable__img--cover {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+  background: var(--color-surface-muted);
+}
+
+.zoomable--framed .zoomable__img {
+  border: 1px solid var(--color-border-image);
+  border-radius: var(--radius-sm);
+}
+
+.project__cover {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project--wide .project__cover {
+  border-bottom: 0;
+}
