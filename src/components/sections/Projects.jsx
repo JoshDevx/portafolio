@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Section from '../ui/Section.jsx';
 import FeaturedProject from '../projects/FeaturedProject.jsx';
 import ProjectCard from '../projects/ProjectCard.jsx';
@@ -13,6 +13,13 @@ export default function Projects() {
 
   // Imagen abierta en el visor ({ src, alt }) o null si está cerrado
   const [zoomedImage, setZoomedImage] = useState(null);
+
+  // Al cargar los proyectos la página crece: si se entró con un ancla
+  // (p. ej. /#formacion), se vuelve a llevar al usuario a esa sección.
+  useEffect(() => {
+    if (loading || !window.location.hash) return;
+    document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+  }, [loading]);
 
   const featured = projects.find((project) => project.featured);
   const others = projects.filter((project) => project !== featured);

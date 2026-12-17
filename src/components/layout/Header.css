@@ -1,6 +1,11 @@
+/* Cabecera fija: siempre visible al hacer scroll */
 .site-header {
-  background: var(--color-surface);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255, 255, 255, 0.92);
   border-bottom: 1px solid var(--color-border);
+  backdrop-filter: saturate(180%) blur(8px);
 }
 
 .site-header__inner {
@@ -23,7 +28,6 @@
 
 .site-nav {
   display: flex;
-  flex-wrap: wrap;
   gap: 0 0.8rem;
   margin: 0;
   padding: 0;
@@ -31,11 +35,13 @@
 }
 
 .site-nav__link {
+  position: relative;
   display: block;
   padding: 1.2rem 1rem;
   font-size: var(--fs-base);
   color: var(--color-text-body);
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .site-header__brand:hover,
@@ -44,10 +50,52 @@
   text-decoration: underline;
 }
 
-/* En móvil la navegación ocupa toda la fila y se reparte sin aplastarse */
+/* Sección activa: texto en color principal y barra inferior */
+.site-nav__link[aria-current] {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.site-nav__link[aria-current]::after {
+  content: '';
+  position: absolute;
+  right: 1rem;
+  bottom: 0.4rem;
+  left: 1rem;
+  height: 0.2rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+}
+
+/*
+ * Móvil: el menú ocupa una sola fila deslizable en horizontal
+ * para que la cabecera fija no robe media pantalla.
+ */
 @media (max-width: 48em) {
+  .site-header__inner {
+    padding-block: 0.4rem 0;
+  }
+
+  .site-header__brand {
+    padding-block: 0.8rem 0.4rem;
+  }
+
+  .site-nav-wrapper {
+    width: calc(100% + 2 * var(--gutter));
+    margin-inline: calc(-1 * var(--gutter));
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Difumina el borde derecho para indicar que hay más enlaces */
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+
+  .site-nav-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
   .site-nav {
-    margin-inline: -1rem;
+    padding-inline: calc(var(--gutter) - 1rem);
+    width: max-content;
   }
 
   .site-nav__link {

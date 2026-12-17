@@ -135,3 +135,8 @@ main:focus {
     transform: none;
   }
 }
+
+/* Las anclas (#proyectos...) se detienen debajo de la cabecera fija */
+section[id] {
+  scroll-margin-top: var(--header-height, 7rem);
+}
