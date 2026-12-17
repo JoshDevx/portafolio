@@ -1,0 +1,56 @@
+.site-header {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 2.4rem;
+  padding-block: 0.8rem;
+}
+
+.site-header__brand {
+  padding-block: 1.2rem;
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__link {
+  display: block;
+  padding: 1.2rem 1rem;
+  font-size: var(--fs-base);
+  color: var(--color-text-body);
+  text-decoration: none;
+}
+
+.site-header__brand:hover,
+.site-nav__link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+/* En móvil la navegación ocupa toda la fila y se reparte sin aplastarse */
+@media (max-width: 48em) {
+  .site-nav {
+    margin-inline: -1rem;
+  }
+
+  .site-nav__link {
+    padding: 1rem;
+  }
+}

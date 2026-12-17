@@ -1,0 +1,14 @@
+.site-footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.site-footer__inner {
+  padding-block: 2.4rem;
+}
+
+.site-footer__text {
+  margin: 0;
+  font-size: var(--fs-base-sm);
+  color: var(--color-text-muted);
+}

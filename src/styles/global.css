@@ -53,22 +53,26 @@ a:hover {
   white-space: nowrap;
 }
 
-/* Temporal (etapa 1): se elimina en la etapa 2 */
-.stage-check {
-  padding-block: var(--section-padding);
+/* Enlace para saltar la navegación con teclado: visible solo al recibir foco */
+.skip-link {
+  position: absolute;
+  top: -10rem;
+  left: 1.6rem;
+  z-index: 10;
+  padding: 1rem 1.6rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-dark);
+  color: var(--color-surface);
+  font-weight: 600;
+  text-decoration: none;
 }
 
-.stage-check__title {
-  margin-block: 0.8rem 1.2rem;
-  font-family: var(--font-heading);
-  font-size: var(--fs-h1);
-  line-height: 1.08;
-  letter-spacing: -0.02em;
+.skip-link:focus {
+  top: 1.6rem;
+  color: var(--color-surface);
 }
 
-.stage-check__text {
-  margin: 0;
-  max-width: 56rem;
-  font-size: var(--fs-lg);
-  color: var(--color-text-muted);
+/* El main recibe foco desde el skip-link; no necesita contorno */
+main:focus {
+  outline: none;
 }
