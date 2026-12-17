@@ -1,0 +1,63 @@
+/*
+ * Tokens de diseño extraídos de design/index.html.
+ * Todas las medidas en rem con base 10px (1rem = 10px, ver reset.css).
+ */
+:root {
+  /* Colores */
+  --color-bg: #f8fafc;            /* fondo general */
+  --color-surface: #ffffff;       /* tarjetas y secciones blancas */
+  --color-surface-muted: #f1f5f9; /* hover de botón secundario, fondo de imágenes */
+  --color-border: #e2e8f0;        /* bordes suaves */
+  --color-border-strong: #94a3b8; /* botón secundario, cajas del flujo */
+  --color-border-image: #cbd5e1;  /* borde de capturas */
+
+  --color-text: #0f172a;          /* texto principal */
+  --color-text-body: #334155;     /* párrafos y navegación */
+  --color-text-muted: #475569;    /* textos secundarios */
+  --color-text-subtle: #64748b;   /* etiquetas pequeñas */
+
+  --color-primary: #0e7490;       /* acento principal */
+  --color-primary-dark: #164e63;  /* hover y bloque de contacto */
+  --color-primary-soft: #e6f3f6;  /* chips y fondos suaves */
+  --color-primary-ink: #155e75;   /* texto de chips */
+
+  --color-contact-text: #d5ebf1;   /* texto secundario sobre fondo oscuro */
+  --color-contact-border: #a5d3df; /* bordes de botones sobre fondo oscuro */
+
+  --color-focus: #f59e0b;         /* contorno de foco accesible */
+
+  /* Tipografía */
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', 'Inter', sans-serif;
+
+  --fs-xs: 1.2rem;
+  --fs-sm: 1.3rem;
+  --fs-base-sm: 1.4rem;
+  --fs-base: 1.5rem;
+  --fs-body: 1.6rem;
+  --fs-md: 1.7rem;
+  --fs-lg: 1.8rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 2.2rem;
+  --fs-3xl: 2.6rem;
+  --fs-stat: 3rem;
+  --fs-h2: clamp(2.8rem, 3.4vw, 3.8rem);
+  --fs-h1: clamp(3.4rem, 5vw, 5.4rem);
+
+  --lh-body: 1.6;
+
+  /* Layout */
+  --container-max: 112rem;
+  --gutter: clamp(2rem, 4vw, 4rem);
+  --section-padding: clamp(4.8rem, 7vw, 8.8rem);
+
+  /* Radios */
+  --radius-sm: 1rem;
+  --radius-md: 1.4rem;
+  --radius-lg: 1.6rem;
+  --radius-xl: 2rem;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-card: 0 0.1rem 0.2rem rgba(15, 23, 42, 0.04);
+}

@@ -1,0 +1,74 @@
+/* Estilos globales compartidos por toda la aplicación */
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+:focus-visible {
+  outline: 0.3rem solid var(--color-focus);
+  outline-offset: 0.2rem;
+}
+
+/* Contenedor centrado reutilizable (máx. 1120px como en el diseño) */
+.container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Etiqueta en mayúsculas que precede a los títulos de sección */
+.eyebrow {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+/* Solo para lectores de pantalla */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Temporal (etapa 1): se elimina en la etapa 2 */
+.stage-check {
+  padding-block: var(--section-padding);
+}
+
+.stage-check__title {
+  margin-block: 0.8rem 1.2rem;
+  font-family: var(--font-heading);
+  font-size: var(--fs-h1);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.stage-check__text {
+  margin: 0;
+  max-width: 56rem;
+  font-size: var(--fs-lg);
+  color: var(--color-text-muted);
+}
