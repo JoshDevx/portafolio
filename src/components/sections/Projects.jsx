@@ -1,13 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Section from '../ui/Section.jsx';
 import FeaturedProject from '../projects/FeaturedProject.jsx';
 import ProjectCard from '../projects/ProjectCard.jsx';
 import ImageDialog from '../projects/ImageDialog.jsx';
+import ProjectFilters from '../projects/ProjectFilters.jsx';
 import { useProjects } from '../../hooks/useProjects.js';
 import { PROJECTS_INTRO } from '../../data/projects.js';
+import { getFilterTools, getProjectTools } from '../../lib/projectTools.js';
 import '../projects/Projects.css';
 
-/** Sección de proyectos: uno destacado arriba y el resto en grilla. */
+/** Sección de proyectos: filtros, uno destacado arriba y el resto en grilla. */
 export default function Projects() {
   const { projects, loading } = useProjects();
 
@@ -21,8 +23,16 @@ export default function Projects() {
     document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
   }, [loading]);
 
-  const featured = projects.find((project) => project.featured);
-  const others = projects.filter((project) => project !== featured);
+  // Herramienta elegida en los filtros (null = todos los proyectos)
+  const [activeTool, setActiveTool] = useState(null);
+  const filterTools = useMemo(() => getFilterTools(projects), [projects]);
+
+  const visible = activeTool
+    ? projects.filter((project) => getProjectTools(project).includes(activeTool))
+    : projects;
+
+  const featured = visible.find((project) => project.featured);
+  const others = visible.filter((project) => project !== featured);
 
   return (
     <Section
@@ -37,13 +47,25 @@ export default function Projects() {
         </p>
       ) : (
         <div className="projects">
+          {filterTools.length > 0 && (
+            <ProjectFilters
+              tools={filterTools}
+              active={activeTool}
+              onChange={setActiveTool}
+              shown={visible.length}
+              total={projects.length}
+            />
+          )}
+
           {featured && <FeaturedProject project={featured} onZoom={setZoomedImage} />}
 
-          <div className="projects__grid">
-            {others.map((project) => (
-              <ProjectCard key={project.slug} project={project} onZoom={setZoomedImage} />
-            ))}
-          </div>
+          {others.length > 0 && (
+            <div className="projects__grid">
+              {others.map((project) => (
+                <ProjectCard key={project.slug} project={project} onZoom={setZoomedImage} />
+              ))}
+            </div>
+          )}
         </div>
       )}
 

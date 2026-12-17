@@ -27,7 +27,7 @@ export default function ProjectCard({ project, onZoom }) {
           {project.title}
         </h3>
         <ProjectImpact value={project.impact_value} label={project.impact_label} />
-        <ProjectDetails project={project} />
+        <ProjectDetails project={project} collapsible />
 
         {project.extra_image_url && (
           <div className="project__links">
