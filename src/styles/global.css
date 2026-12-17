@@ -76,3 +76,62 @@ a:hover {
 main:focus {
   outline: none;
 }
+
+/* ---------- Animaciones ---------- */
+
+/* Aparición suave de cada sección al entrar en pantalla (ver useReveal) */
+.reveal {
+  opacity: 0;
+  transform: translateY(2.4rem);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Entrada del Hero al cargar la página */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.6rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-in {
+  animation: fade-up 0.7s ease both;
+}
+
+.animate-in--delay {
+  animation-delay: 0.15s;
+}
+
+/* Tarjetas que se elevan ligeramente al pasar el ratón */
+.lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (hover: hover) {
+  .lift:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 0.8rem 2.4rem rgba(15, 23, 42, 0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .animate-in {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  .lift:hover {
+    transform: none;
+  }
+}

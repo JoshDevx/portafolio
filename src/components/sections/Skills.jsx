@@ -14,7 +14,7 @@ export default function Skills() {
     >
       <ul className="skills">
         {SKILLS.map((skill) => (
-          <li key={skill.name} className="skill">
+          <li key={skill.name} className="skill lift">
             <h3 className="skill__name">{skill.name}</h3>
             <p className="skill__level">{skill.level}</p>
             <TagList tags={skill.tags} label={`Detalle de ${skill.name}`} />

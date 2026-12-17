@@ -19,7 +19,7 @@ export default function About() {
 
         <ul className="about__highlights">
           {ABOUT.highlights.map((item) => (
-            <li key={item.title} className="highlight">
+            <li key={item.title} className="highlight lift">
               <h3 className="highlight__title">{item.title}</h3>
               <p className="highlight__text">{item.text}</p>
             </li>

@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section id="inicio" className="hero" aria-labelledby="inicio-titulo">
       <div className="container hero__grid">
-        <div>
+        <div className="animate-in">
           <p className="hero__badge">{HERO.badge}</p>
           <h1 id="inicio-titulo" className="hero__title">
             {HERO.title}
@@ -23,7 +23,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <aside className="summary" aria-labelledby="resumen-titulo">
+        <aside className="summary animate-in animate-in--delay" aria-labelledby="resumen-titulo">
           <h2 id="resumen-titulo" className="summary__title">
             Resumen en 30 segundos
           </h2>
@@ -41,7 +41,7 @@ export default function Hero() {
 
       <ul className="container stats" aria-label="Logros en cifras">
         {STATS.map((stat) => (
-          <li key={stat.value} className="stats__item">
+          <li key={stat.value} className="stats__item lift">
             <p className="stats__value">{stat.value}</p>
             <p className="stats__label">{stat.label}</p>
           </li>

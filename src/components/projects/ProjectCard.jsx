@@ -9,7 +9,7 @@ export default function ProjectCard({ project, onZoom }) {
   const titleId = `${project.slug}-titulo`;
 
   return (
-    <article className={`project${project.wide ? ' project--wide' : ''}`} aria-labelledby={titleId}>
+    <article className={`project lift${project.wide ? ' project--wide' : ''}`} aria-labelledby={titleId}>
       {project.image_url && (
         <ZoomableImage
           src={project.image_url}

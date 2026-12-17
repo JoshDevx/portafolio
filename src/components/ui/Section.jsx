@@ -1,4 +1,5 @@
 import SectionHeader from './SectionHeader.jsx';
+import { useReveal } from '../../hooks/useReveal.js';
 import './Section.css';
 
 /**
@@ -12,13 +13,15 @@ import './Section.css';
  * @param {string}  intro   Párrafo opcional bajo el título.
  */
 export default function Section({ id, alt = false, eyebrow, title, intro, children }) {
+  const revealRef = useReveal();
+
   return (
     <section
       id={id}
       className={`section${alt ? ' section--alt' : ''}`}
       aria-labelledby={`${id}-titulo`}
     >
-      <div className="container">
+      <div ref={revealRef} className="container reveal">
         {title && <SectionHeader id={id} eyebrow={eyebrow} title={title} intro={intro} />}
         {children}
       </div>
