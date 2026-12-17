@@ -230,7 +230,7 @@
 }
 
 .project-more__toggle:hover {
-  color: var(--color-primary-dark);
+  color: var(--color-primary-hover);
 }
 
 .project-more__toggle:focus-visible {
@@ -388,9 +388,9 @@
 
 /* Filtro activo */
 .project-filters__chip[aria-pressed='true'] {
-  color: var(--color-surface);
-  background: var(--color-primary);
-  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+  background: var(--color-primary-fill);
+  border-color: var(--color-primary-fill);
 }
 
 .project-filters__count {

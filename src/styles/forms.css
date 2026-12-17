@@ -73,13 +73,13 @@ button.btn--secondary {
 }
 
 .btn--danger {
-  background: var(--color-danger);
-  color: var(--color-surface);
+  background: var(--color-danger-fill);
+  color: var(--color-on-primary);
 }
 
 .btn--danger:hover {
-  background: var(--color-danger-dark);
-  color: var(--color-surface);
+  background: var(--color-danger-fill-hover);
+  color: var(--color-on-primary);
 }
 
 .btn--small {

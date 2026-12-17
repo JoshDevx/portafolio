@@ -20,7 +20,16 @@
   --color-primary-dark: #164e63;  /* hover y bloque de contacto */
   --color-primary-soft: #e6f3f6;  /* chips y fondos suaves */
   --color-primary-ink: #155e75;   /* texto de chips */
+  --color-primary-hover: #164e63; /* enlaces al pasar el mouse */
 
+  /* Rellenos de botones (iguales en modo claro y oscuro) */
+  --color-primary-fill: #0e7490;
+  --color-primary-fill-hover: #164e63;
+  --color-on-primary: #ffffff;    /* texto sobre rellenos de color */
+
+  --color-header-bg: rgba(255, 255, 255, 0.92); /* cabecera translúcida */
+
+  --color-contact-bg: #164e63;     /* bloque de contacto (siempre oscuro) */
   --color-contact-text: #d5ebf1;   /* texto secundario sobre fondo oscuro */
   --color-contact-border: #a5d3df; /* bordes de botones sobre fondo oscuro */
 
@@ -36,6 +45,8 @@
   --color-danger-dark: #991b1b;
   --color-danger-soft: #fef2f2;
   --color-danger-border: #fecaca;
+  --color-danger-fill: #b91c1c;      /* botón eliminar (igual en ambos modos) */
+  --color-danger-fill-hover: #991b1b;
   --color-success: #166534;
   --color-success-soft: #f0fdf4;
   --color-success-border: #bbf7d0;
@@ -74,4 +85,51 @@
 
   /* Sombras */
   --shadow-card: 0 0.1rem 0.2rem rgba(15, 23, 42, 0.04);
+  --shadow-lift: 0 0.8rem 2.4rem rgba(15, 23, 42, 0.08);
+
+  color-scheme: light dark;
+}
+
+/*
+ * Modo oscuro automático: sigue la preferencia del sistema operativo.
+ * Solo se redefinen colores; los componentes usan los mismos tokens.
+ * Los rellenos de botones y el bloque de contacto no cambian.
+ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0b1220;
+    --color-surface: #111a2b;
+    --color-surface-muted: #1a2538;
+    --color-border: #233047;
+    --color-border-strong: #475569;
+    --color-border-image: #334155;
+
+    --color-text: #f1f5f9;
+    --color-text-body: #cbd5e1;
+    --color-text-muted: #a3b1c4;
+    --color-text-subtle: #94a3b8;
+
+    --color-primary: #5fc4d8;       /* enlaces y acentos legibles sobre fondo oscuro */
+    --color-primary-dark: #a5e3ef;
+    --color-primary-hover: #a5e3ef;
+    --color-primary-soft: #0f3340;
+    --color-primary-ink: #8fd6e6;
+
+    --color-header-bg: rgba(11, 18, 32, 0.88);
+
+    --color-accent: #fbbf24;
+    --color-accent-soft: #2a2110;
+    --color-accent-border: #a16207;
+
+    --color-danger: #f87171;
+    --color-danger-dark: #fca5a5;
+    --color-danger-soft: #2a1414;
+    --color-danger-border: #7f1d1d;
+    --color-success: #4ade80;
+    --color-success-soft: #10261a;
+    --color-success-border: #166534;
+
+    --shadow-card: 0 0.1rem 0.2rem rgba(0, 0, 0, 0.3);
+    --shadow-lift: 0 0.8rem 2.4rem rgba(0, 0, 0, 0.45);
+  }
 }

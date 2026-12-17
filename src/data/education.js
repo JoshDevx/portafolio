@@ -7,7 +7,7 @@ export const STUDIES = [
     description: 'Iniciando la carrera con la nivelación Kick Off EPE.',
   },
   {
-    status: 'Egresado · may. 2024 – dic. 2025',
+    status: 'Egresado · may. 2024 – dic. 2026',
     title: 'Computación e Informática',
     institution: 'Cibertec',
     description: 'Base en programación, bases de datos y desarrollo de software.',

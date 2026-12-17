@@ -5,8 +5,8 @@
   align-items: center;
   padding: clamp(2.8rem, 5vw, 5.6rem);
   border-radius: var(--radius-xl);
-  background: var(--color-primary-dark);
-  color: var(--color-surface);
+  background: var(--color-contact-bg);
+  color: var(--color-on-primary);
 }
 
 .contact__title {
@@ -39,7 +39,7 @@
   padding-inline: 2.2rem;
   border: 1px solid var(--color-contact-border);
   border-radius: var(--radius-sm);
-  color: var(--color-surface);
+  color: var(--color-on-primary);
   font-weight: 600;
   text-decoration: none;
   transition: background-color 0.2s ease;
@@ -47,17 +47,17 @@
 
 .contact__link:hover {
   background: rgba(255, 255, 255, 0.1);
-  color: var(--color-surface);
+  color: var(--color-on-primary);
 }
 
 /* Correo: botón blanco destacado */
 .contact__link--primary {
-  border-color: var(--color-surface);
-  background: var(--color-surface);
-  color: var(--color-primary-dark);
+  border-color: var(--color-on-primary);
+  background: var(--color-on-primary);
+  color: var(--color-contact-bg);
 }
 
 .contact__link--primary:hover {
-  background: var(--color-primary-soft);
-  color: var(--color-primary-dark);
+  background: var(--color-contact-text);
+  color: var(--color-contact-bg);
 }

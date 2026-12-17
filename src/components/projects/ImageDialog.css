@@ -39,12 +39,12 @@
   padding-inline: 2rem;
   border: 0;
   border-radius: var(--radius-sm);
-  background: var(--color-primary);
-  color: var(--color-surface);
+  background: var(--color-primary-fill);
+  color: var(--color-on-primary);
   font-weight: 600;
   cursor: pointer;
 }
 
 .image-dialog__close:hover {
-  background: var(--color-primary-dark);
+  background: var(--color-primary-fill-hover);
 }
