@@ -1,17 +1,14 @@
 import Header from './components/layout/Header.jsx';
 import Footer from './components/layout/Footer.jsx';
-import Section from './components/ui/Section.jsx';
 import Hero from './components/sections/Hero.jsx';
 import About from './components/sections/About.jsx';
 import Projects from './components/sections/Projects.jsx';
 import Skills from './components/sections/Skills.jsx';
 import Experience from './components/sections/Experience.jsx';
 import Education from './components/sections/Education.jsx';
+import Contact from './components/sections/Contact.jsx';
 
-/**
- * Página pública. Las secciones se rellenan una a una en las próximas etapas;
- * por ahora solo existen sus anclas para probar la navegación.
- */
+/** Página pública: todas las secciones en el orden del diseño. */
 export default function App() {
   return (
     <>
@@ -28,7 +25,7 @@ export default function App() {
         <Experience />
         <Projects />
         <Education />
-        <Section id="contacto" eyebrow="Contacto" title="[CONTENIDO PRÓXIMA ETAPA]" />
+        <Contact />
       </main>
 
       <Footer />
