@@ -106,7 +106,16 @@ create trigger projects_touch_updated_at
   for each row execute function public.touch_updated_at();
 
 -- ---------------------------------------------------------------------
--- 3. Imágenes de proyectos (Storage)
+-- 3. Permisos de la API (los proyectos nuevos de Supabase no los dan solos)
+-- ---------------------------------------------------------------------
+grant usage on schema public to anon, authenticated;
+grant select on public.projects to anon, authenticated;
+grant insert, update, delete on public.projects to authenticated;
+grant select on public.admins to authenticated;
+grant execute on function public.is_admin() to anon, authenticated;
+
+-- ---------------------------------------------------------------------
+-- 4. Imágenes de proyectos (Storage)
 --    Bucket público para lectura; solo admin sube, cambia o borra.
 -- ---------------------------------------------------------------------
 insert into storage.buckets (id, name, public)
