@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /registro
+
+Sitemap: https://portafolio-six-delta-41.vercel.app/sitemap.xml

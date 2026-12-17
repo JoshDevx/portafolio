@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+  Plantilla de la imagen de vista previa (Open Graph) 1200x630.
+  Para regenerar public/og-image.png:
+  chrome --headless --screenshot=og.png --window-size=1200,630 --hide-scrollbars design/og-image.html
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Space+Grotesk:wght@700&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 56px;
+    align-items: center;
+    padding: 72px 80px;
+    font-family: Inter, sans-serif;
+    color: #fff;
+    background: #164e63;
+    background-image: radial-gradient(circle at 85% 15%, rgba(14, 116, 144, 0.9), transparent 55%);
+  }
+  .badge {
+    display: inline-block;
+    margin-bottom: 28px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid #a5d3df;
+    font-size: 22px;
+    font-weight: 600;
+    color: #d5ebf1;
+  }
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 78px;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+  }
+  .role {
+    margin-top: 18px;
+    font-size: 34px;
+    font-weight: 600;
+    color: #fcd34d;
+  }
+  .tools {
+    margin-top: 28px;
+    font-size: 24px;
+    color: #d5ebf1;
+  }
+  .url {
+    margin-top: 40px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #a5d3df;
+  }
+  /* Mini gráfico de barras decorativo */
+  .chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    height: 330px;
+    padding: 28px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(165, 211, 223, 0.4);
+  }
+  .bar { flex: 1; border-radius: 10px 10px 4px 4px; background: #a5d3df; }
+  .bar.accent { background: #f59e0b; }
+</style>
+</head>
+<body>
+  <div>
+    <p class="badge">Piura, Perú · Disponible para nuevas oportunidades</p>
+    <h1>Valentino Mendoza</h1>
+    <p class="role">Analista de Datos Junior</p>
+    <p class="tools">Power BI · DAX · SQL Server · Excel · Power Automate</p>
+    <p class="url">portafolio-six-delta-41.vercel.app</p>
+  </div>
+  <div class="chart" aria-hidden="true">
+    <div class="bar" style="height: 38%"></div>
+    <div class="bar" style="height: 55%"></div>
+    <div class="bar" style="height: 47%"></div>
+    <div class="bar" style="height: 72%"></div>
+    <div class="bar accent" style="height: 100%"></div>
+  </div>
+</body>
+</html>
