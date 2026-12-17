@@ -1,1 +1,2 @@
-Guarda aquí tu CV con el nombre valentino-mendoza-cv.pdf para activar el botón "Descargar CV (PDF)".
+valentino-mendoza-cv.pdf se genera desde design/cv.html con Chrome:
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --no-pdf-header-footer --print-to-pdf=public\cv\valentino-mendoza-cv.pdf file:///D:/portafolio/design/cv.html

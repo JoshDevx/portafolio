@@ -6,7 +6,7 @@ export const CONTACT = {
   textWithoutCv: 'Busco mi próxima oportunidad como analista de datos. Escríbeme y conversemos.',
   // Para activar la descarga: guarda el PDF en public/cv/valentino-mendoza-cv.pdf
   // y cambia null por '/cv/valentino-mendoza-cv.pdf'.
-  cvUrl: null,
+  cvUrl: '/cv/valentino-mendoza-cv.pdf',
   links: [
     { label: 'josmdev@gmail.com', href: 'mailto:josmdev@gmail.com', primary: true },
     { label: '+51 916 967 736', href: 'tel:+51916967736' },
