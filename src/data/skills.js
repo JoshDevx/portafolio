@@ -29,5 +29,5 @@ export const SKILLS = [
   },
 ];
 
-// Entre corchetes porque así viene en el diseño: falta confirmar el texto final.
-export const SKILLS_LEARNING = 'Reforzando ahora: [Python (pandas), Git y GitHub].';
+export const SKILLS_LEARNING =
+  'Reforzando ahora: Python (pandas), Git y GitHub. También tengo base en Java y .NET.';

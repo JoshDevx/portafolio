@@ -1,0 +1,51 @@
+/* El margen superior compensa la falta de párrafo introductorio, como en el diseño */
+.jobs {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 3.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.job {
+  padding: clamp(2rem, 3vw, 3.2rem);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.job__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1.6rem;
+  margin-bottom: 1.4rem;
+}
+
+.job__role {
+  font-size: var(--fs-xl);
+}
+
+.job__company {
+  margin: 0;
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+}
+
+.job__period {
+  margin: 0;
+  font-size: var(--fs-base-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.job__achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin: 0;
+  padding-left: 2rem;
+  font-size: var(--fs-base);
+  color: var(--color-text-body);
+}
