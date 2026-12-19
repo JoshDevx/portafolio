@@ -5,7 +5,7 @@
 -- 3. Ejecuta este archivo en Supabase: SQL Editor -> New query -> Run.
 -- =====================================================================
 insert into public.admins (user_id)
-select id from auth.users where email = 'TU_CORREO@ejemplo.com'
+select id from auth.users where email = 'josmdev@gmail.com'
 on conflict (user_id) do nothing;
 
 -- Comprobación: debe devolver una fila con tu correo
